@@ -3,7 +3,6 @@
 A home-built replica of the F-16 side stick controller (SSC), made as a USB joystick for **DCS World**.
 It uses a 3D-printed grip and gimbal, two Hall-effect sensors for the axes, and an I²C button matrix inside the grip, all driven by an Arduino Pro Micro.
 
-![Grip controls](docs/images/grip-controls.png)
 
 ## Features
 
