@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1000" viewBox="0 0 1700 1000" font-family="Inter" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#18233a"/><stop offset="1" stop-color="#0d1420"/></radialGradient>
+<linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#3a4659"/><stop offset=".55" stop-color="#4f5d74"/><stop offset="1" stop-color="#2c3646"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+</defs>
+<rect width="1700" height="1000" fill="url(#bg)"/><rect width="1700" height="1000" fill="url(#grid)"/>
+<text x="60" y="78" fill="#fff" font-size="38" font-weight="800" letter-spacing="1">F-16 <tspan fill="#ffb020">·</tspan> SIDE STICK CONTROLLER (SSC)</text>
+<text x="62" y="114" fill="#8ea0b8" font-size="20">Grip controls layout</text>
+<text x="430" y="935" text-anchor="middle" fill="#6f8099" font-size="17" letter-spacing="3">SIDE VIEW</text>
+<text x="1160" y="935" text-anchor="middle" fill="#6f8099" font-size="17" letter-spacing="3">FRONT VIEW (THUMB SIDE)</text>
+<ellipse cx="443" cy="872" rx="72" ry="16" fill="#1d2636" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M371 800 V872 H515 V800" fill="#2a3444" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="443" cy="800" rx="72" ry="16" fill="#2f3a4c" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M270 772 H560 Q572 772 572 784 V792 Q572 804 560 804 H270 Q258 804 258 792 V784 Q258 772 270 772Z" fill="#323e52" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M392 772 L388 600 C386 540 380 500 360 470 C330 450 290 440 262 420 C235 400 225 360 238 320 C252 280 300 255 360 248 C420 242 470 250 500 285 C525 315 520 360 505 400 C492 440 490 480 492 540 L496 772Z" fill="url(#body)" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M262 330 C300 290 380 275 470 290" fill="none" stroke="#7c8aa3" stroke-width="2" stroke-dasharray="4 6"/>
+<rect x="300" y="238" width="22" height="16" rx="4" fill="#ffb020" stroke="#000" stroke-opacity=".3"/>
+<rect x="395" y="230" width="44" height="18" rx="6" fill="#ff5a4e" stroke="#000" stroke-opacity=".3"/>
+<rect x="500" y="455" width="16" height="30" rx="5" fill="#ff5a4e" stroke="#000" stroke-opacity=".3"/>
+<path d="M356 466 C346 496 334 516 312 534 C312 544 324 546 336 538 C356 522 368 500 372 478Z" fill="#ffb020" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<path d="M292 778 C282 750 280 720 288 690 C292 680 304 680 304 692 C300 720 302 748 310 776Z" fill="#ffb020" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<circle cx="300" cy="788" r="6" fill="#1d2636" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="494" y="728" width="22" height="20" rx="5" fill="#ffb020" stroke="#000" stroke-opacity=".35"/>
+<ellipse cx="1155" cy="872" rx="66" ry="15" fill="#1d2636" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1089 800 V872 H1221 V800" fill="#2a3444" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="1155" cy="790" rx="112" ry="24" fill="#323e52" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1100 790 L1098 600 C1096 540 1070 480 1060 420 C1052 360 1060 300 1090 270 C1120 245 1190 240 1230 262 C1262 282 1272 330 1262 380 C1252 440 1210 520 1208 600 L1210 790Z" fill="url(#body)" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1078 330 C1100 270 1220 262 1250 320 C1262 360 1240 395 1160 398 C1090 400 1070 370 1078 330Z" fill="#26303f" stroke="#7c8aa3" stroke-width="2"/>
+<circle cx="1112" cy="312" r="14" fill="#ffb020" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<circle cx="1205" cy="302" r="24" fill="#ff5a4e" stroke="#000" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="1205" cy="302" r="17" fill="none" stroke="#7a1f1a" stroke-opacity="1" stroke-width="2"/>
+<circle cx="1205" cy="302" r="10" fill="none" stroke="#7a1f1a" stroke-opacity="1" stroke-width="2"/>
+<circle cx="1205" cy="302" r="4" fill="none" stroke="#7a1f1a" stroke-opacity="1" stroke-width="2"/>
+<rect x="1103" y="349" width="30" height="30" rx="5" fill="#ff5a4e" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<path d="M1108 364H1128M1118 354V374" stroke="#7a1f1a" stroke-width="3"/>
+<rect x="1170" y="351" width="30" height="30" rx="5" fill="#ff5a4e" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<path d="M1175 366H1195M1185 356V376" stroke="#7a1f1a" stroke-width="3"/>
+<rect x="1258" y="322" width="14" height="24" rx="5" fill="#ffb020" stroke="#000" stroke-opacity=".35"/>
+<path d="M1062 452 h-16 a6 6 0 0 0 -6 6 v28 a6 6 0 0 0 6 6 h20" fill="#26303f" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1037" y="459" width="26" height="26" rx="5" fill="#ff5a4e" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+<path d="M1042 472H1058M1050 464V480" stroke="#7a1f1a" stroke-width="3"/>
+<path d="M1043 790 A112 24 0 0 0 1267 790" fill="#323e52" stroke="#c9d3e0" stroke-width="3" stroke-linejoin="round"/>
+<rect x="60" y="440" width="250" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ffb020" stroke-width="2"/>
+<rect x="60" y="440" width="6" height="60" rx="3" fill="#ffb020"/>
+<text x="78" y="466" fill="#fff" font-size="19" font-weight="700">Trigger</text>
+<text x="78" y="488" fill="#93a3ba" font-size="15" font-style="italic">Two-stage</text>
+<path d="M310 470.0 L340 505" stroke="#ffb020" stroke-width="2" fill="none"/>
+<circle cx="310" cy="470.0" r="4" fill="#ffb020"/>
+<circle cx="340" cy="505" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="340" cy="505" r="3" fill="#fff"/>
+<rect x="40" y="620" width="215" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ffb020" stroke-width="2"/>
+<rect x="40" y="620" width="6" height="60" rx="3" fill="#ffb020"/>
+<text x="58" y="646" fill="#fff" font-size="19" font-weight="700">Paddle Switch</text>
+<text x="58" y="668" fill="#93a3ba" font-size="15" font-style="italic">Lever</text>
+<path d="M255 650.0 L294 705" stroke="#ffb020" stroke-width="2" fill="none"/>
+<circle cx="255" cy="650.0" r="4" fill="#ffb020"/>
+<circle cx="294" cy="705" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="294" cy="705" r="3" fill="#fff"/>
+<rect x="560" y="700" width="250" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ffb020" stroke-width="2"/>
+<rect x="560" y="700" width="6" height="60" rx="3" fill="#ffb020"/>
+<text x="578" y="726" fill="#fff" font-size="19" font-weight="700">Pinky Switch</text>
+<text x="578" y="748" fill="#93a3ba" font-size="15" font-style="italic">Button</text>
+<path d="M560 730.0 L516 738" stroke="#ffb020" stroke-width="2" fill="none"/>
+<circle cx="560" cy="730.0" r="4" fill="#ffb020"/>
+<circle cx="516" cy="738" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="516" cy="738" r="3" fill="#fff"/>
+<rect x="690" y="160" width="290" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ffb020" stroke-width="2"/>
+<rect x="690" y="160" width="6" height="60" rx="3" fill="#ffb020"/>
+<text x="708" y="186" fill="#fff" font-size="19" font-weight="700">Weapon Release</text>
+<text x="708" y="208" fill="#93a3ba" font-size="15" font-style="italic">Pickle button</text>
+<path d="M980 190.0 L1112 312" stroke="#ffb020" stroke-width="2" fill="none"/>
+<circle cx="980" cy="190.0" r="4" fill="#ffb020"/>
+<circle cx="1112" cy="312" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="1112" cy="312" r="3" fill="#fff"/>
+<rect x="690" y="300" width="290" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ff5a4e" stroke-width="2"/>
+<rect x="690" y="300" width="6" height="60" rx="3" fill="#ff5a4e"/>
+<text x="708" y="326" fill="#fff" font-size="19" font-weight="700">Target Management</text>
+<text x="708" y="348" fill="#93a3ba" font-size="15" font-style="italic">TMS · 4-way hat</text>
+<path d="M980 330.0 L1118 364" stroke="#ff5a4e" stroke-width="2" fill="none"/>
+<circle cx="980" cy="330.0" r="4" fill="#ff5a4e"/>
+<circle cx="1118" cy="364" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="1118" cy="364" r="3" fill="#fff"/>
+<rect x="690" y="480" width="290" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ff5a4e" stroke-width="2"/>
+<rect x="690" y="480" width="6" height="60" rx="3" fill="#ff5a4e"/>
+<text x="708" y="506" fill="#fff" font-size="19" font-weight="700">Countermeasures Mgmt</text>
+<text x="708" y="528" fill="#93a3ba" font-size="15" font-style="italic">CMS · 4-way hat</text>
+<path d="M980 510.0 L1050 472" stroke="#ff5a4e" stroke-width="2" fill="none"/>
+<circle cx="980" cy="510.0" r="4" fill="#ff5a4e"/>
+<circle cx="1050" cy="472" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="1050" cy="472" r="3" fill="#fff"/>
+<rect x="1340" y="160" width="300" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ff5a4e" stroke-width="2"/>
+<rect x="1340" y="160" width="6" height="60" rx="3" fill="#ff5a4e"/>
+<text x="1358" y="186" fill="#fff" font-size="19" font-weight="700">Trim</text>
+<text x="1358" y="208" fill="#93a3ba" font-size="15" font-style="italic">4-way hat</text>
+<path d="M1340 190.0 L1205 302" stroke="#ff5a4e" stroke-width="2" fill="none"/>
+<circle cx="1340" cy="190.0" r="4" fill="#ff5a4e"/>
+<circle cx="1205" cy="302" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="1205" cy="302" r="3" fill="#fff"/>
+<rect x="1340" y="300" width="300" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ffb020" stroke-width="2"/>
+<rect x="1340" y="300" width="6" height="60" rx="3" fill="#ffb020"/>
+<text x="1358" y="326" fill="#fff" font-size="19" font-weight="700">Missile Step / NWS</text>
+<text x="1358" y="348" fill="#93a3ba" font-size="15" font-style="italic">AR Disconnect · A-G Toggle</text>
+<path d="M1340 330.0 L1272 334" stroke="#ffb020" stroke-width="2" fill="none"/>
+<circle cx="1340" cy="330.0" r="4" fill="#ffb020"/>
+<circle cx="1272" cy="334" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="1272" cy="334" r="3" fill="#fff"/>
+<rect x="1340" y="450" width="300" height="60" rx="10" fill="#111a29" fill-opacity=".92" stroke="#ff5a4e" stroke-width="2"/>
+<rect x="1340" y="450" width="6" height="60" rx="3" fill="#ff5a4e"/>
+<text x="1358" y="476" fill="#fff" font-size="19" font-weight="700">Display Management</text>
+<text x="1358" y="498" fill="#93a3ba" font-size="15" font-style="italic">DMS · 4-way hat</text>
+<path d="M1340 480.0 L1185 366" stroke="#ff5a4e" stroke-width="2" fill="none"/>
+<circle cx="1340" cy="480.0" r="4" fill="#ff5a4e"/>
+<circle cx="1185" cy="366" r="7" fill="none" stroke="#fff" stroke-width="2"/><circle cx="1185" cy="366" r="3" fill="#fff"/>
+<rect x="1340" y="640" width="300" height="130" rx="12" fill="#111a29" stroke="#2b3850"/>
+<rect x="1360" y="664" width="22" height="22" rx="5" fill="#ff5a4e"/><text x="1394" y="681" fill="#e3e9f2" font-size="17">4-way hat (×4)</text>
+<circle cx="1371" cy="720" r="11" fill="#ffb020"/><text x="1394" y="726" fill="#e3e9f2" font-size="17">Push button</text>
+<text x="1360" y="756" fill="#8ea0b8" font-size="15">16 hat + 6 buttons = 22 total</text>
+<text x="1640" y="972" text-anchor="end" fill="#4d5c73" font-size="15">DIY F-16 stick for DCS World</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0ZTMwZDJkNy1jNWZkLTRiYmEtYmJmNi1lYzUxMGJlYTM0ODgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaDVufpfSimxAQHoRTFP3pZQAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphYTYzZTcxMi1jZTNiLTRmNmYtYTJiZC02ZmM2NGNiMTVjNzhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDZ2jlR7NQUx2U1zXj3rvKgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggqT2xjD6U47fJHqoq1xrwSUE1MNFBqq3qkwshiIEP6nukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEb4V6TTVbPhHOPeBZaWkOkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHVypfstNDck8vMWFlFx+vSxVVO77g5xS/a8T+d6OoR5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSy7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRlMzBkMmQ3LWM1ZmQtNGJiYS1iYmY2LWVjNTEwYmVhMzQ4OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJiZmRiODAzLTZjMzUtNGFhNi04YWRmLTRkZDFhOTQzZDEyZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCpPbGMPpTjt8keqirXGvBJQTUw0UGqreqTCyGIgQ/qe6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+zDe5SHsJHyvJVWJUqJ3k3qJoXJjwevWMt4Slfa0aHGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCphb6mXca9dn3qctPFmvJlIPOoYguKlmCUgYYxlHn0h0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJhDrdfvlqrB9a+jGyzq/D6Vc8yPY2PG6S8q8DU+rVa4yqj2ZZav5wd6ZK7m9D9bK7KlG7+hwU/F1LRTNBvmP+0=</c2pa:manifest></metadata></svg>
